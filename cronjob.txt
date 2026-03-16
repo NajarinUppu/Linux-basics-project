@@ -1,0 +1,6 @@
+# Cron job for devuser1
+# Appends "Hello DevOps" to /tmp/devops.log every minute
+# five stars indicate 5 things
+# * - Mins (0-59)
+# 2nd * Hour (0-23) 3rd * Day of month(1-31)  4th Month(1-12) 5th * is  day of week sun either 0 or 7 mon -1 tue-2...
+* * * * * echo "Hello DevOps" >> /tmp/devops.log
